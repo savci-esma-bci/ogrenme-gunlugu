@@ -1,2 +1,8 @@
-# ogrenme-gunlugu
-Ogrenme Gunlugum ve Notlar (BMG odev) [temp]
+# Öğrenme Günlüğüm
+
+Berger efekti üzerine kısa notlarım.
+
+## Notlar
+
+| Tarih | Konu | Not dosyası |
+|---|---|---|
